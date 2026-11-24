@@ -93,7 +93,8 @@ behavior can emerge."
    cross-talk mean improvements interfere less. That is known to help
    evolvability when conditions change, and it uses fewer synapses.
 5. **Fewer parameters, each mutated more often.** Brain mutations per birth
-   are capped at 10 and spread over every weight and bias. Unused synapses
+   are Poisson(BrainAverageMutation gene, max 10, + Background Mutation
+   Chance), ~20–30 in test 2, spread over every weight and bias. Unused synapses
    dilute the mutation rate of useful ones.
 
 ## Evidence from v2 (tracked by `tools/run_stats.py`)

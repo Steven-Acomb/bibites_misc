@@ -248,19 +248,39 @@ real hour).**
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
 
+**11-24 save (234.9 h, gen 168–183; only +4.6 sim h since 11-21).**
+- Energy: bibites 33.9% in 229–235 h (32–33% over 205–229 h); meat 18.8%,
+  plants 10.6%, free 36.7%. 902 alive.
+- **Correction: no lineage has frozen its brain.** In the game code
+  (`NEATBrain.CopyBrain`) the number of brain mutations per birth is
+  Poisson(BrainAverageMutation + Background Mutation Chance), and each
+  mutation's size is BrainMutationSigma + Background Mutation Variance.
+  - This world has chance 20 and variance 10%, so a bibite at 0 / 0 still
+    gets ~20 mutations of size ~0.10 per birth. Raising its genes to 10 /
+    0.011 only takes it to ~30 and ~0.11.
+  - The 11-07 and 11-21 "brain mutation switched off" readings were wrong.
+    Low values of these genes barely change how much brains mutate.
+  - Both genes now drift with almost no effect on fitness (inferred).
+- **Top species:** 17398 *Ghostspectrae karronzus* is down to 237 (from
+  312). 18007 *Ghostspectrae radium* (founded 224 h, gen 168) has 110.
+- **Sweep:** surroundings back up to 0.028 (11-21: 0.022); own state 0.139.
+- **Shared habits:** Speed→Grab −0.015 (86%), Speed→Want2Heal +0.013 (87%),
+  Speed→Rotate −0.008 (88%), Phero2Angle→EggProduction −0.005 (81%), and
+  new Phero3Angle→Herding −0.004 (80%). TimeAlive→Digestion dropped out.
+- No latches. Species tied to zones 1.13×.
+
 **11-21 save (230.3 h, gen 161–181; +10.1 sim h).**
 - Energy: bibites 32–33% through 205–229 h, 34.0% in the last partial hour;
   meat 20.6 → 18.8%. Plants 11%, free 36%. 915 alive.
 - **17398 *Ghostspectrae karronzus*** (founded 205 h, gen 155) now holds
   312 of 915.
-  - Its brains are nearly frozen: BrainAverageMutation median 0.91 and
-    BrainMutationSigma 0.0002 (others: 1.64 / 0.011).
-  - Population brain mutation median is 1.42 (140 at 0), down from 4.5 on
-    11-20.
-  - This is the second dominant line to switch brain mutation off (after
-    15796 on 11-07). Possible pattern: when most offspring die young, lines
-    whose offspring copy a working brain exactly may win (inferred,
-    unverified).
+  - BrainAverageMutation median 0.91 and BrainMutationSigma 0.0002
+    (others: 1.64 / 0.011). Population BrainAverageMutation median 1.42
+    (140 at 0), down from 4.5 on 11-20.
+  - *Corrected 11-24:* I first wrote that its brains were "nearly frozen".
+    Wrong: background mutation (chance 20, variance 10%) is added on top of
+    these genes, so every birth still gets ~21 brain mutations of size
+    ~0.10 (see the 11-24 entry).
 - **Sweep: surroundings fell to 0.022** (11-20: 0.034); own state rose to
   0.133.
 - **Shared habits are strengthening:** Speed→Grab −0.018 (91%),
