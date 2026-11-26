@@ -248,6 +248,24 @@ real hour).**
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
 
+**11-26 save (240.2 h, gen 171–186; +5.3 sim h since 11-24).**
+- Energy: bibites 33.5–33.8% over 229–240 h; meat 19.0%, plants 10.6%,
+  free 37.0%. 981 alive. The last doubling window (134.6–240.2 h)
+  averages 33.5% with sd 1.1.
+- **Species:** 17398 *Ghostspectrae karronzus* still leads (218). Its
+  daughter species are splitting off: 18439 *grandpaeus* (72) and 18435
+  *mrmatheus* (47), both founded at 236 h. 18007 *radium* is no longer in
+  the top three.
+- **Sweep:** surroundings 0.025, own state 0.137.
+- **Shared habits:** seven, but no longer any pheromone ones.
+  - Speed: →Grab −0.013 (90%), →Want2Heal +0.013 (87%), →Rotate −0.007
+    (91%), →Digestion −0.007 (82%), →ClkReset +0.006 (81%), →Want2Attack
+    +0.006 (83%).
+  - Maturity→ClkReset −0.010 (81%).
+  - The Phero2Angle→EggProduction and Phero3Angle→Herding habits dropped
+    out.
+- No latches; largest self-loop +0.73. Species tied to zones 1.19×.
+
 **11-24 save (234.9 h, gen 168–183; only +4.6 sim h since 11-21).**
 - Energy: bibites 33.9% in 229–235 h (32–33% over 205–229 h); meat 18.8%,
   plants 10.6%, free 36.7%. 902 alive.
