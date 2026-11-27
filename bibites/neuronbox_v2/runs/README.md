@@ -248,6 +248,28 @@ real hour).**
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
 
+**11-27 save (249.0 h, gen 181–194; +8.8 sim h).**
+- **Measured run speed (first screenshot pair):** 240:12:31 at 11-26 07:25:04
+  → 249:02:10 at 11-27 10:30:50. That is 8.83 sim h in 27.10 real h,
+  **0.33 sim h per real hour**.
+  - The game's own sim/real readout went x0.51 → x0.29, and its tick rate
+    20 → 12 tps, as bibites + eggs rose 1,053 → 1,284.
+  - The ~0.75 used for the Dec 12 plateau date was measured at ~450–1,000
+    bibites and is too high at this population.
+- **Population is growing:** bibites + eggs 967 at 236 h → 1,284 at 249 h
+  (1,158 alive in the save), the highest of the run.
+- **Energy:** bibite share up to 35.1% (245–249 h), meat down to 16.9%,
+  plants 10.4%, free 37.6%. The last doubling window averages 34.3%.
+- **Species:** 17398 *karronzus* has been displaced by its daughters: 18439
+  *grandpaeus* (324), 18435 *mrmatheus* (258) and 18508 *hofsteepascalus*
+  (108, founded 238 h, also from 17398).
+- **Sweep:** surroundings fell to 0.018 (lowest since 11-06); own state
+  0.149.
+- **Shared habits:** four. TimeAlive→Digestion +0.010 (82%) is back;
+  Speed→Grab −0.009 (82%), Speed→Digestion −0.009 (83%), Speed→Rotate −0.006
+  (81%). Speed→Want2Heal dropped out.
+- No latches; largest self-loop +0.73. Species tied to zones 1.06×.
+
 **11-26 save (240.2 h, gen 171–186; +5.3 sim h since 11-24).**
 - Energy: bibites 33.5–33.8% over 229–240 h; meat 19.0%, plants 10.6%,
   free 37.0%. 981 alive. The last doubling window (134.6–240.2 h)
