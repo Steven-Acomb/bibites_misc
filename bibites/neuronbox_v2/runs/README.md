@@ -248,6 +248,23 @@ real hour).**
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
 
+**11-28 save (256.2 h, gen 184–199; +7.2 sim h).**
+- **Run speed, second pair:** 249:02:10 at 11-27 11:20:53 → 256:14:21 at
+  11-28 09:21:11 is 7.20 sim h in 22.01 real h, **0.33 sim h per real
+  hour** again, at ~1,200 bibites + eggs. The game's readout showed x0.37 /
+  x0.33.
+- **Energy is the flattest of the run:** hourly bibite share stayed within
+  34.7–35.8% over 244–256 h. Meat 16.6–18.0%, plants ~10–11%, free ~37%.
+  Bibites + eggs held at ~1,190–1,250. 1,054 alive in the save.
+- **Species:** 18439 *grandpaeus* (267), 18435 *mrmatheus* (153), 18712
+  *yurionicensis* (245 h, from karronzus ) (86).
+- **Sweep, continuing a trend:** surroundings 0.016 (lowest yet; 0.034 on
+  11-20), own state 0.153 (highest yet).
+- **Shared habits:** TimeAlive→EggProduction +0.024 (83%), the largest
+  habit so far; TimeAlive→ClkReset −0.012 (84%); Speed→Grab −0.009 (82%),
+  Speed→Digestion −0.009 (87%), Speed→Rotate −0.006 (84%).
+- No latches; largest self-loop +0.67. Species tied to zones 1.20×.
+
 **11-27 save (249.0 h, gen 181–194; +8.8 sim h).**
 - **Measured run speed (first screenshot pair):** 240:12:31 at 11-26 07:25:04
   → 249:02:10 at 11-27 10:30:50. That is 8.83 sim h in 27.10 real h,
