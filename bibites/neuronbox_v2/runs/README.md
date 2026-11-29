@@ -248,6 +248,27 @@ real hour).**
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
 
+**11-29 save (265.0 h, gen 189–204; +8.8 sim h).**
+- **Run speed, third pair:** 256:14:31 at 11-28 09:36:12 → 265:00:53 at
+  11-29 08:52:25 is 8.77 sim h in 23.27 real h, **0.38 sim h per real
+  hour**, at ~1,110–1,180 bibites + eggs (readout x0.43 at both ends).
+  Pairs so far: 0.33, 0.33, 0.38.
+- **Energy:** the bibite share is climbing again, 34.6% at 256 h → 37.0% at
+  264–265 h, the highest of the run. Meat fell to 16.0%, plants ~10.5%,
+  free 36.6%. Bibites + eggs eased 1,180 → 1,110 (982 alive).
+- **Species:** a different branch of the family has taken over. 18757
+  *mudmanishus* (180) and 18795 *kularusvenertis* (93) both split from
+  17004 *fuchi* (from devinni). 18435 *mrmatheus*
+  still leads (212); 18439 *grandpaeus* fell from 267 to 52.
+- BrainAverageMutation median rose to 2.80 (11-28: 1.34). Per the 11-24
+  correction this barely changes actual brain mutation.
+- **Sweep:** surroundings 0.016 (flat vs 11-28), own state 0.166 (highest
+  yet).
+- **Shared habits:** TimeAlive→ClkReset −0.020 (89%), TimeAlive→Digestion
+  +0.019 (86%), Speed→Digestion −0.009 (85%), Speed→Grab −0.008 (82%),
+  Speed→Rotate −0.006 (85%). TimeAlive→EggProduction dropped out.
+- No latches; largest self-loop +0.66. Species tied to zones 1.11×.
+
 **11-28 save (256.2 h, gen 184–199; +7.2 sim h).**
 - **Run speed, second pair:** 249:02:10 at 11-27 11:20:53 → 256:14:21 at
   11-28 09:21:11 is 7.20 sim h in 22.01 real h, **0.33 sim h per real
