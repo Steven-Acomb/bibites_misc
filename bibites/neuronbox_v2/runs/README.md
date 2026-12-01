@@ -269,6 +269,21 @@ real hour).**
   Speed→Grab −0.007 (80%), Speed→Rotate −0.007 (85%).
   TimeAlive→Digestion and Speed→Digestion dropped out.
 - BrainAverageMutation median 4.03 (no real effect; see 11-24).
+- **Why meat is falling** (asked 12-01; data.bin plus saves 11-08 → 12-01):
+  - Meat energy 596 kE (200–220 h) → 438 kE (280–300 h), −27%. Deaths per
+    hour rose slightly, 3,982 → 4,207. Meat pellet age is unchanged
+    (median ~0.3 h), so meat lasts as long as before.
+  - Each death leaves less meat: median meat pellet amount 8.9 (11-08) →
+    5.9, and newborn body size (d2Size, under 2 min old) 0.183 → 0.138,
+    tracking SizeRatio 0.53 (11-20) → 0.43. 78–83% of corpses are under 10
+    min old. So smaller babies make smaller corpses (inferred).
+  - Meat eating is small but up: meat is 3.4% of stomach energy (11-08:
+    0.7%; 166 vs 36 units). Diet median is 0.000; at diet 0 meat digests at
+    the world's minimum 15% (plants 50%). With meat's energy density 10 vs
+    plant 5, a unit of meat is worth ~60% of a unit of plant.
+  - Live bites are common but unchanged: 454 of 1,033 alive have been
+    bitten (11-08: 419 of 945), from the template's constant half-strength
+    Want2Attack. Not predation.
 - No latches; largest self-loop +0.65. Species tied to zones 1.09×.
 
 **11-29 save (265.0 h, gen 189–204; +8.8 sim h).**
