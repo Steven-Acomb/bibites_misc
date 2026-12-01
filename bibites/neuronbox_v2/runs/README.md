@@ -248,6 +248,29 @@ real hour).**
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
 
+**12-01 save (284.6 h, gen 196–210; +19.6 sim h).**
+- **Run speed, fourth pair:** 265:00:55 at 11-29 09:02:29 → 284:34:15 at
+  12-01 06:36:09 is 19.56 sim h in 45.56 real h, **0.43 sim h per real
+  hour**, at ~1,090–1,160 bibites + eggs (readout x0.55 → x0.47). Pairs so
+  far: 0.33, 0.33, 0.38, 0.43.
+- **Energy:** the bibite share stepped up to ~38% and has held there:
+  37.5–38.7% in every 2 h step over 265–285 h. Meat ~15%, plants ~10%, free
+  ~36%. The last doubling window (156.8–284.6 h) averages 36.7%, +4.7 pts
+  over the previous one. Bibites + eggs ~1,100–1,160; 1,033 alive.
+- **Species:** all one family. Ancestry runs bilolikargauravus → *devinni*
+  → *mateuszjanuszes* → *karronzus*, then splits:
+  - from *mrmatheus*: 19379 *marinesandrewus* (260, founded 264 h) and
+    19283 *crombachius* (92);
+  - from 18423 *fuchi*: 18795 *kularusvenertis* (169), and its own daughters
+    19709 *pynnonenericus* (39) and 19741 *yodexxus* (33).
+- **Sweep:** surroundings 0.014 (lowest yet), own state 0.163.
+- **Shared habits:** TimeAlive→ClkReset −0.021 (85%); new
+  TimeAlive→Accelerate −0.007 (83%), i.e. older bibites move slower;
+  Speed→Grab −0.007 (80%), Speed→Rotate −0.007 (85%).
+  TimeAlive→Digestion and Speed→Digestion dropped out.
+- BrainAverageMutation median 4.03 (no real effect; see 11-24).
+- No latches; largest self-loop +0.65. Species tied to zones 1.09×.
+
 **11-29 save (265.0 h, gen 189–204; +8.8 sim h).**
 - **Run speed, third pair:** 256:14:31 at 11-28 09:36:12 → 265:00:53 at
   11-29 08:52:25 is 8.77 sim h in 23.27 real h, **0.38 sim h per real
@@ -256,9 +279,12 @@ real hour).**
 - **Energy:** the bibite share is climbing again, 34.6% at 256 h → 37.0% at
   264–265 h, the highest of the run. Meat fell to 16.0%, plants ~10.5%,
   free 36.6%. Bibites + eggs eased 1,180 → 1,110 (982 alive).
-- **Species:** a different branch of the family has taken over. 18757
-  *mudmanishus* (180) and 18795 *kularusvenertis* (93) both split from
-  17004 *fuchi* (from devinni). 18435 *mrmatheus*
+- **Species:** 18757 *mudmanishus* (180) and 18795 *kularusvenertis* (93)
+  both split from 18423 *Ghostspectrae fuchi* (235 h, from *karronzus*).
+  *Corrected 12-01:* I first matched the wrong species. Two species are
+  named *fuchi*, and the other one (17004 *Jihoonum fuchi*) is from
+  *devinni*. So this is still the *karronzus* family, not a different
+  branch. 18435 *mrmatheus*
   still leads (212); 18439 *grandpaeus* fell from 267 to 52.
 - BrainAverageMutation median rose to 2.80 (11-28: 1.34). Per the 11-24
   correction this barely changes actual brain mutation.
