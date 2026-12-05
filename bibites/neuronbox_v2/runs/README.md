@@ -248,6 +248,30 @@ real hour).**
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
 
+**12-05 save (298.5 h, gen 203–217; +13.9 sim h since 12-01).**
+- **Crash:** the game crashed earlier in the week and was resumed from the
+  12-01 save, so whatever ran after 284.6 h was lost. The resume screenshot
+  reads 284:54:20.
+- **Run speed, fifth pair:** 284:54:20 at 12-04 09:21:48 → 298:29:51 at
+  12-05 11:59:19 is 13.59 sim h in 26.63 real h, **0.51 sim h per real
+  hour**, at ~1,075–1,170 bibites + eggs. The readout showed x0.59 / x0.57
+  and 23–24 tps (vs 12–17 tps on 11-27 → 11-29 at a similar population).
+  Pairs so far: 0.33, 0.33, 0.38, 0.43, 0.51.
+- **Energy:** the bibite share is easing off its high, 38.4% at 279–281 h →
+  36.7% at 297–298 h. Meat is flat at ~15%, plants ~10.5%, free ~37%.
+  Bibites + eggs 1,169 → 1,080; 976 alive.
+- **Species:** the *fuchi* branch is winning. 18795 *kularusvenertis*
+  (155) and its daughters 19709 *pynnonenericus* (86), 20067 *hendriconis*
+  (74, founded 288 h) and 20184 *alexius* (40) total ~355. The *mrmatheus*
+  branch fell: 19379 *marinesandrewus* 260 → 74, plus daughter 20216
+  *aggravatius* (34).
+- **Sweep:** surroundings back up to 0.027 (12-01: 0.014), own state 0.171
+  (highest yet).
+- **Shared habits:** the four Speed habits, Speed→Want2Heal +0.012 (80%),
+  →Grab −0.011 (87%), →Digestion −0.008 (85%), →Rotate −0.008 (87%). All
+  the TimeAlive habits dropped out.
+- No latches; largest self-loop +0.64. Species tied to zones 1.25×.
+
 **12-01 save (284.6 h, gen 196–210; +19.6 sim h).**
 - **Run speed, fourth pair:** 265:00:55 at 11-29 09:02:29 → 284:34:15 at
   12-01 06:36:09 is 19.56 sim h in 45.56 real h, **0.43 sim h per real
