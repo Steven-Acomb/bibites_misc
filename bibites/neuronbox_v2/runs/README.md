@@ -248,6 +248,35 @@ real hour).**
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
 
+**12-07 save (322.0 h, gen 212–227; +23.5 sim h).**
+- **Run speed, sixth pair:** 298:29:51 at 12-05 11:59:19 → 321:57:16 at
+  12-07 08:04:33 is 23.46 sim h in 44.09 real h, **0.53 sim h per real
+  hour**. The first screenshot is the 12-05 end one, so this assumes the
+  game ran unpaused from it. Readout x0.57 → x0.52.
+- **Energy:** the bibite share peaked at 39.0% (309–311 h), its highest
+  yet, then fell to 36.1% by 321–322 h. Meat swung back up, 14.8% → 17.9%.
+  Plants ~11%, free ~35%.
+- **Population down:** bibites + eggs ~1,100 → ~940; 856 alive, the
+  lowest since 11-20.
+- **Meat explanation holds:** newborn size is back up 0.138 → 0.171 and
+  SizeRatio 0.425 → 0.460 (12-01 → 12-07). Bigger babies, bigger corpses,
+  more meat. Stomach meat share of energy 1.7% (12-01: 3.4%); Diet median
+  0.015.
+- **Species:** a radiation from 18795 *kularusvenertis*, which itself is
+  down to 29. Its daughters: 20732 *quiekmevius* (113, founded 315 h),
+  20271 *boycerianus* (106), 20559 *dukworthgregorius* (92), 20690
+  *wiebegavinus* (53), 20769 *ducotephilippus* (25). The *mrmatheus* branch
+  has dropped out of the top six.
+- **Zones:** species tied to zones 1.35× (highest in weeks). *quiekmevius*
+  holds 35% of East_Middle (big pellets) and 23% of East_North.
+- **Sweep:** surroundings 0.030, own state 0.191 (highest yet).
+- **Shared habits:** TimeAlive→EggProduction +0.031 (80%), the largest so
+  far, is back; TimeAlive→Digestion +0.021 (84%); Speed→Grab −0.016 (81%),
+  Speed→Digestion −0.010 (83%), Speed→Rotate −0.008 (85%); new
+  TimeAlive→Rotate +0.006 (82%).
+- No latches, but the largest self-loop is +0.83, the highest of the run
+  (a latch needs >1.0).
+
 **12-05 save (298.5 h, gen 203–217; +13.9 sim h since 12-01).**
 - **Crash:** the game crashed earlier in the week and was resumed from the
   12-01 save, so whatever ran after 284.6 h was lost. The resume screenshot
