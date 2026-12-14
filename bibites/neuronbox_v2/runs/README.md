@@ -248,6 +248,43 @@ real hour).**
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
 
+**12-12 save (388.0 h, gen 240–256; +66.0 sim h).**
+- **Run speed, seventh pair:** 321:57:20 at 12-08 10:43:33 → 388:00:29 at
+  12-12 19:30:12 is 66.05 sim h in 104.78 real h, **0.63 sim h per real
+  hour**. Steve: the game was "in background a bunch". Readout x0.53 →
+  x0.81 as the population fell.
+- **Doubling gains shrank for the first time:** the last window (208.5–388
+  h) averages 35.4%, only +1.0 pt over the previous one (earlier gains were
+  ±4).
+- **But the share is falling now:** 38.1% at 364–370 h → 33.9% at 382–388
+  h, the lowest since ~220 h. Meat 19.3%, plants up to 12.2% (from ~9.5% at
+  358–364 h), free 34.6%.
+- **Population falling:** bibites + eggs ~960 (320 h) → 748 (382–388 h);
+  659 alive. Energy per bibite is about the same, ~1.25 kE (inferred from
+  the biomass/count streams).
+  - Deaths per bibite per hour went 3.3 (300–320 h) → 4.25 (380–400 h).
+  - Median age at death 2.5 min; median age alive fell 35 → 25 min.
+  - Eggs laid per bibite (mean) unchanged at ~3.
+- **New genera.** Everything descends from 20126 *Ghostspectrae
+  merkwuerdigus* (a daughter of *kularusvenertis*). Its descendants have
+  drifted far enough to be named new genera:
+  - *Rookuscamillae*: 22314 *micahberesi* (92), 22309 *mestasgabrielus*
+    (68), 22354 *liatyschristinae* (47), and their parent 21700
+    *millssilasius* (31);
+  - *Rudolphaidenus*: 22145 *olssonrasmii* (48);
+  - *Zhiluus*: 22397 *cortesgeramiaei* (38).
+- **Bodies shifted:** HatchTime median 87 (12-07) → 65, the first big
+  reversal of its long rise. SizeRatio 0.46 → 0.53. Newborn size 0.143.
+  HerdSeparationDistance up to 78. Colour 0.67 / 0.59 / 0.35.
+- **Sweep:** own state 0.240 (highest yet), surroundings 0.021.
+- **Shared habits:** TimeAlive→Accelerate −0.021 (83%), back and three times
+  stronger; Speed→Digestion −0.021 (81%); **TimeAlive→Want2Lay −0.009
+  (81%)**, the first shared Want2Lay habit, with older bibites less willing
+  to lay (own state, not food); Minute→Rotate −0.005 (81%).
+- Meat in stomachs 4.7% of energy (highest so far); Diet median 0.001.
+- No latches; largest self-loop +0.50 (12-07: +0.83, now gone). Species
+  tied to zones 1.24×.
+
 **12-07 save (322.0 h, gen 212–227; +23.5 sim h).**
 - **Run speed, sixth pair:** 298:29:51 at 12-05 11:59:19 → 321:57:16 at
   12-07 08:04:33 is 23.46 sim h in 44.09 real h, **0.53 sim h per real
