@@ -130,6 +130,13 @@ resolution from each save's species tree:
   settled population shows flat efficiency AND flat internal sensitivity.
   Rising internal sensitivity means structure may be accumulating ahead of
   a behavior change.
+- **Brains are part of it (Steve, 12-16):** a plateau also means a local
+  optimum in brain adaptation. The point is to know the steady state under
+  the current settings ("what will happen if we leave the sim running for
+  infinity more hours", "not transient effects"). That lets later changes be
+  credited to the settings, and shows whether this is "an evolutionary cul
+  de sac" where only a settings change will show more behavioral/brain
+  adaptation.
 - **Rejected:** a fixed window such as "flat across two takeover cycles". It
   presumes how long adaptation takes, which can't be known and should slow
   down over time. Takeovers aren't a criterion.
