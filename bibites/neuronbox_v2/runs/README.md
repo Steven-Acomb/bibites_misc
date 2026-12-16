@@ -248,6 +248,35 @@ real hour).**
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
 
+**12-16 save (394.6 h, gen 242–261; +6.6 sim h).**
+- **Run speed, eighth pair:** 388:00:52 at 12-15 19:57:59 → 394:35:48 at
+  12-16 06:45:57 is 6.58 sim h in 10.80 real h, **0.61 sim h per real
+  hour**. The readout fell x0.84 → x0.45 as the population jumped.
+- **Baby boom from ~390 h** (hourly data.bin):
+  - births 3,200 → 5,900 per sim h, deaths following;
+  - bibites + eggs 722 (388 h) → 1,068 (394 h); 955 alive;
+  - mean eggs laid per bibite 3.1 → 3.8–4.3;
+  - bibite energy flat (~920–970 kE), so energy per head fell 1.29 →
+    0.87 kE;
+  - median death age 2.6 → 1.9 min, median age alive 20 min, newborn size
+    0.143 → 0.090, SizeRatio 0.53 → 0.44.
+- **Behind it: 22688 *Rookuscamillae wüsteria*,** founded at 390 h (gen
+  253, from *mestasgabrielus*), already 229 bibites. Its LayTime median is
+  22 vs 35 for everyone else, so it makes eggs much faster. Its ClockSpeed
+  is 4.1 vs 7.6. Its members are younger (15 vs 23 min) and smaller (0.42 vs
+  0.81). A quantity-over-quality strategy (inferred).
+  - Others: 22669 *glitchchooofi* (96, same parent), 22406 *Zhiluus
+    harksus* (83), 22545 *blakethepattonius* (67).
+- **Energy:** bibite share ~33–34% (low 31.9% at 392–393 h); meat ~18–20%,
+  plants ~12%. Doubling gain +0.7 pts (12-12: +1.0).
+- **Sweep:** own state 0.254 (highest yet), surroundings 0.022.
+- **Shared habits:** eight, the most and strongest yet, all own-state.
+  - TimeAlive: →Accelerate −0.032 (83%), →ClkReset −0.031 (87%), →Herding
+    +0.022 (85%), →Want2Attack −0.019 (81%), →Want2Lay −0.013 (83%).
+  - Speed: →Digestion −0.026 (89%), →Rotate −0.008 (80%).
+  - Minute→Rotate −0.007 (81%).
+- No latches; largest self-loop +0.68. Species tied to zones 1.23×.
+
 **12-12 save (388.0 h, gen 240–256; +66.0 sim h).**
 - **Run speed, seventh pair:** 321:57:20 at 12-08 10:43:33 → 388:00:29 at
   12-12 19:30:12 is 66.05 sim h in 104.78 real h, **0.63 sim h per real
