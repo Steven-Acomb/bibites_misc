@@ -137,6 +137,9 @@ resolution from each save's species tree:
   credited to the settings, and shows whether this is "an evolutionary cul
   de sac" where only a settings change will show more behavioral/brain
   adaptation.
+- **Brain timeline:** `tools/brain_timeline.py <saves...> --since 29`
+  computes the brain measures for every save at its sim time, and averages
+  them per doubling window (cached in `brain_timeline.csv`).
 - **Rejected:** a fixed window such as "flat across two takeover cycles". It
   presumes how long adaptation takes, which can't be known and should slow
   down over time. Takeovers aren't a criterion.
@@ -272,6 +275,28 @@ real hour).**
   from 15101 *lacerdus* (gen 110). The top species are now genus
   *Godopedrus*: 15796 *leo* (240) and 15742 *leventianus* (178).
 - **Species tied to zones:** 1.09× (mixed).
+
+**Brain timeline, first run (12-16; 29 saves from 29.0 to 394.6 h).**
+- Gap: no saves between 77.6 h and 166.7 h, so the 74.7–120.4 h window has
+  one save.
+- **Own-state responses are still climbing, roughly linearly in sim time:**
+  - push at the outputs 0.106 (166.7 h) → 0.254 (394.6 h);
+  - inside L3 0.278 → 0.403;
+  - real behavior change 0.058 → 0.087.
+  - Per doubling, own_out gained +0.087 then +0.053. A smaller gain per
+    doubling, but at a steady rate per sim hour, so not levelling off.
+- **Surroundings rose until ~210–220 h, then fell back and has been flat:**
+  - push at outputs peaked 0.035 (211.5 h), now 0.014–0.030;
+  - inside L3 peaked 0.074, now 0.029–0.051;
+  - real behavior change ~0.010–0.019, now 0.011.
+  - Per doubling: sur_out −0.003, sur_L3 −0.016, beh_sur −0.004.
+  - Shared habits from a surroundings input: 1–2 at 211–235 h, none since.
+- **Shared habits:** 0–1 until 200 h, then 4–8. Largest size 0.006 → 0.032.
+- **Feedback connections are not in use:** feedback / forward mean |w|
+  went 1.06 at 29 h to ~0.90–0.93 since 54 h. Feedback weights sit slightly
+  below forward drift.
+- **Self-loops:** the largest sits at 0.43–0.83. There has never been a
+  latch.
 
 **12-16 save (394.6 h, gen 242–261; +6.6 sim h).**
 - **Run speed, eighth pair:** 388:00:52 at 12-15 19:57:59 → 394:35:48 at
