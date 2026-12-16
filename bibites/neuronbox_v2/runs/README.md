@@ -116,6 +116,24 @@ resolution from each save's species tree:
 - Sudden drops mark takeovers: 2025 08-08 → 08-11 (66 → 42) and v2
   10-30 → 11-01 (18 → 14).
 
+**The agreed "adapted enough" (plateau) test (2026-11-01, restated 12-16).**
+- **Data:** the game's own log (`data.bin`, read by `tools/game_log.py`),
+  not save-to-save comparisons. Saves happen at irregular times.
+- **Main metric:** the bibite share of total energy, averaged per doubling of
+  time since the last settings change (`--since 29.0`). Gains that shrink
+  from one doubling to the next mean it's approaching a ceiling. "Adapted
+  enough" means the next doubling is predicted to add less than X%. X is a
+  judgment call, not yet set.
+- **Also watch** gene directionality (trending vs wandering), and since 11-19
+  the plant / meat / free shares settling too.
+- **Hidden build-up check:** the sensitivity inside L3 vs at the outputs. A
+  settled population shows flat efficiency AND flat internal sensitivity.
+  Rising internal sensitivity means structure may be accumulating ahead of
+  a behavior change.
+- **Rejected:** a fixed window such as "flat across two takeover cycles". It
+  presumes how long adaptation takes, which can't be known and should slow
+  down over time. Takeovers aren't a criterion.
+
 **"Adapted enough?" signals (2026-11-01).**
 
 **The 2025 run was not fixed-settings.**
